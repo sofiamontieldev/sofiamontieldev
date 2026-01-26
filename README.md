@@ -15,7 +15,7 @@
 		</li>
         <li>💻 <code>Favorite lang</code>: <b>Java</b></li>
         <li>📫 <code>Contact me at</code>: <b><a href="mailto:esofiamontiel@gmail.com">esofiamontiel@gmail.com</a></b></li>
-        <li>😄 Pronouns: She/her</li>
+        <li>😄 Blog: <a href="https://lilac-rifle-f62.notion.site/Backend-from-scratch-ecaffdaad96d4126a50e5a047bf19aef" target="_blank">Notion</a></li>
         <li>⚡ Fun fact: I traded the lab coat life for chasing NullPointerExceptions.</li>
         <li>I build things to break them. Then I fix them until I learn them by heart.</li>
       </ul>
