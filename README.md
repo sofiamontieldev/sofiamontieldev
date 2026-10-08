@@ -9,7 +9,7 @@
         <li>📍 I’m from Colombia 🇨🇴</li>
         <li>🔭 Currently:
 			<ul>
-            <li>Specializing in Java Architecture, Design Patterns and Backend Scalability at EPAM.</li>
+            <li>Specializing in Java Architecture, Multhreading & Concurrency and Cloud Development at EPAM.</li>
             <li><b>Cloud literacy:</b> AWS Cloud Practitioner fundamentals.</li>
           </ul>
 		</li>
